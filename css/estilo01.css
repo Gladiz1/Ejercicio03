@@ -1,0 +1,49 @@
+/* Estilos generales */
+body {
+    background-color: lemonchiffon;
+}
+
+/* Estilos para todos los encabezados h1, h2, h3 */
+h1, h2, h3 {
+    text-align: center;
+    color: darkgreen;
+}
+
+/* Estilo para la imagen banner principal */
+img[src="../imagenes/bannerSelva.jpg"] {
+    width: 90%;
+}
+
+/* Estilos para los dos primeros párrafos */
+p:first-of-type,
+p:nth-of-type(2) {
+    text-align: justify;
+    font-size: 15pt;
+    color: gray;
+}
+
+/* Estilos para las imágenes 1, 2, 3 */
+img[src="../imagenes/plato_1.jpg"],
+img[src="../imagenes/plato_2.jpg"],
+img[src="../imagenes/plato_3.jpg"] {
+    width: 40%;
+}
+
+/* Estilos para el grupo de imágenes 1 y 2 */
+div:first-of-type {
+    text-align: center;
+}
+
+/* Estilo para la imagen 3 centrada individualmente */
+div:last-of-type {
+    text-align: center;
+}
+
+/* Estilos para los enlaces */
+ a {
+    font-size: 18pt;
+    color: orange;
+    display: block;
+    text-align: left; /* Asegura alineación a la izquierda */
+    margin-bottom: 5px; /* Opcional: espacio entre enlaces */
+}
